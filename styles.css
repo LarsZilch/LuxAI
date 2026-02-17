@@ -159,6 +159,18 @@ ul {
     transform: translateY(-2px);
 }
 
+.btn-green {
+    background-color: #00b894;
+    color: var(--color-white);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-green:hover {
+    background-color: #00a884;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
 /* Header */
 .header {
     padding: var(--spacing-sm) 0;
